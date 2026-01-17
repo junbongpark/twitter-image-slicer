@@ -253,6 +253,12 @@ function App() {
               <div className="split-selector">
                 <span>{t('editor.splitCount')}:</span>
                 <button
+                  className={splitCount === 2 ? 'active' : ''}
+                  onClick={() => setSplitCount(2)}
+                >
+                  {t('editor.split2')}
+                </button>
+                <button
                   className={splitCount === 3 ? 'active' : ''}
                   onClick={() => setSplitCount(3)}
                 >
